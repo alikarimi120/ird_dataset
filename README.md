@@ -1,4 +1,4 @@
-# 📊 Access to the Inherited Retinal Diseases Image Bank
+# 📊 Access to the Inherited Retinal Diseases Dataset
 
 The **Retinal Imaging Dataset** contains data from **391 individuals**, each providing a pair of eye images accompanied by corresponding labels. The cohort includes:  
 
@@ -9,9 +9,19 @@ The **Retinal Imaging Dataset** contains data from **391 individuals**, each pro
 This dataset supports the development of deep learning models for a comprehensive understanding of inherited retinal diseases, as described in the study:  
 **"Automated Diagnosis of the Different Types of Inherited Retinal Diseases Using Deep Learning Technique"**.
 
-The studies use paired color fundus photography (CFP) and infrared (IR) images. The first study reports acquisition with a Visucam Pro NM camera for CFP and Heidelberg Engineering equipment for IR, using data from the Iranian National Registry for Inherited Retinal Diseases (IRDReg®). The study was approved by the Ophthalmic Research Center ethics committee (IR.SBMU.ORC.REC.1396.15), and participants provided consent.
+## 📋 Dataset Specification
 
-## Dataset Statistics
+The studies use paired color fundus photography (CFP) and infrared (IR) images from the Iranian National Registry for Inherited Retinal Diseases (IRDReg®).
+
+## 🔬 Dataset Features
+
+The first study reports acquisition with a Visucam Pro NM camera for CFP and Heidelberg Engineering equipment for IR. Images are organized into Normal, RP, and Stargardt classes.
+
+![Fundus image examples for Normal, retinitis pigmentosa, and Stargardt classes](images/sample.png)
+
+*Fundus image examples from the study, grouped by diagnostic class.*
+
+## 📊 Dataset Statistics
 
 The local copy contains 782 images in each modality, organized into training and test splits. The counts below are per modality; fundus and IR files share the same filenames.
 
@@ -25,7 +35,7 @@ There are 1,564 PNG files across both modalities. `final_label.csv` contains 782
 
 The self-supervised study also reports 5,844 unlabeled fundus images with eye-side information but without disease labels. Those images are not present in the local copy described here.
 
-## Dataset Structure
+### Dataset Structure
 
 ```text
 ird_dataset/
@@ -45,19 +55,25 @@ ird_dataset/
 
 Each class directory contains PNG images. The cache files accompany the train and test splits.
 
-## Study Evaluation
+### Study Evaluation
 
 The first study evaluates single-modality CFP and IR classifiers as well as a multi-input MobileNetV2 model. The second investigates self-supervised pretraining using the additional unlabeled fundus images. The local train/test counts above describe the files provided here and should not be assumed to reproduce every study's experimental split.
 
 ---
 
-## 📥 How to Access
+## 💻 Code & Resources
+
+### 📥 How to Access
 
 To request access to the Inherited Retinal Diseases Image Bank, please complete **one** of the following forms:
 
 **🔗 [Access Request Form via RIOVS SBMU Portal](https://en.riovs.sbmu.ac.ir/Access-to-Inherited-Retinal-Diseases-Image-Bank)**
 
 **🔗 [Access Request Form via Google Forms](https://forms.gle/2NsrLxojnDg7kphy5)**
+
+## 🏥 Ethical Considerations
+
+The first study was approved by the Ophthalmic Research Center ethics committee (IR.SBMU.ORC.REC.1396.15), and participants provided consent.
 
 ---
 
@@ -77,7 +93,18 @@ By accessing the dataset, you agree to:
 
 ---
 
-## Citation
+## 📧 Official Contact
+
+**Ali Karimi**
+
+School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+
+- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
+- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
+- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
+- **Dataset contact:** [sabbaghi.opt@gmail.com](mailto:sabbaghi.opt@gmail.com)
+
+## 📚 Citation
 
 If you use this dataset in your research, please cite the following papers:
 
@@ -105,17 +132,6 @@ If you use this dataset in your research, please cite the following papers:
 }
 ```
 
-## Contact
-
-**Ali Karimi**
-
-School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
-
-- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
-- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
-- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
-- **Dataset contact:** [sabbaghi.opt@gmail.com](mailto:sabbaghi.opt@gmail.com)
-
-## License
+## 📄 License
 
 Academic use is permitted. For commercial use, please contact us for permission.
