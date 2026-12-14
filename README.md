@@ -23,9 +23,10 @@ This dataset supports the development of deep learning models for a comprehensiv
 - **Acquisition equipment:** The first study reports a Visucam Pro NM camera for CFP and Heidelberg Engineering equipment for IR.
 - **Additional research data:** The self-supervised study reports unlabeled fundus images with eye-side information but without disease labels.
 
-<img src="images/sample.png" alt="Fundus image examples for Normal, retinitis pigmentosa, and Stargardt classes" width="600">
-
-*Fundus image examples from the study, grouped by diagnostic class.*
+<p align="center">
+  <img src="images/sample.png" alt="Fundus image examples for Normal, retinitis pigmentosa, and Stargardt classes" width="600"><br>
+  <em>Fundus image examples from the study, grouped by diagnostic class.</em>
+</p>
 
 ## 📊 Dataset Statistics
 
