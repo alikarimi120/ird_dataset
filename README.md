@@ -63,7 +63,9 @@ The first study evaluates single-modality CFP and IR classifiers as well as a mu
 
 ## 💻 Code & Resources
 
-### 📥 How to Access
+See [Dataset Structure](#dataset-structure) for the available files and their organization.
+
+## 📥 How to Access
 
 To request access to the Inherited Retinal Diseases Image Bank, please complete **one** of the following forms:
 
@@ -73,7 +75,7 @@ To request access to the Inherited Retinal Diseases Image Bank, please complete 
 
 ## 🏥 Ethical Considerations
 
-The first study was approved by the Ophthalmic Research Center ethics committee (IR.SBMU.ORC.REC.1396.15), and participants provided consent.
+The studies report approval under ethics code **IR.SBMU.ORC.REC.1396.15**, and participants provided consent.
 
 ---
 
