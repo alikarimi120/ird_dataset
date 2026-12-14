@@ -11,13 +11,19 @@ This dataset supports the development of deep learning models for a comprehensiv
 
 ## 📋 Dataset Specification
 
-The studies use paired color fundus photography (CFP) and infrared (IR) images from the Iranian National Registry for Inherited Retinal Diseases (IRDReg®).
+- **Task:** Classification of inherited retinal diseases
+- **Imaging modalities:** Color fundus photography (CFP) and infrared (IR) imaging
+- **Source:** Iranian National Registry for Inherited Retinal Diseases (IRDReg®)
+- **Classes:** Normal, retinitis pigmentosa (RP), and Stargardt disease (STGD)
 
 ## 🔬 Dataset Features
 
-The first study reports acquisition with a Visucam Pro NM camera for CFP and Heidelberg Engineering equipment for IR. Images are organized into Normal, RP, and Stargardt classes.
+- **Paired imaging:** CFP and IR images are available for the same eye filenames.
+- **Three diagnostic groups:** Images cover normal eyes, RP, and STGD.
+- **Acquisition equipment:** The first study reports a Visucam Pro NM camera for CFP and Heidelberg Engineering equipment for IR.
+- **Additional research data:** The self-supervised study reports unlabeled fundus images with eye-side information but without disease labels.
 
-![Fundus image examples for Normal, retinitis pigmentosa, and Stargardt classes](images/sample.png)
+<img src="images/sample.png" alt="Fundus image examples for Normal, retinitis pigmentosa, and Stargardt classes" width="600">
 
 *Fundus image examples from the study, grouped by diagnostic class.*
 
@@ -35,7 +41,7 @@ There are 1,564 PNG files across both modalities. `final_label.csv` contains 782
 
 The self-supervised study also reports 5,844 unlabeled fundus images with eye-side information but without disease labels. Those images are not present in the local copy described here.
 
-### Dataset Structure
+## 🗂️ Dataset Structure
 
 ```text
 ird_dataset/
@@ -53,17 +59,15 @@ ird_dataset/
         └── test.cache
 ```
 
-Each class directory contains PNG images. The cache files accompany the train and test splits.
-
-### Study Evaluation
-
-The first study evaluates single-modality CFP and IR classifiers as well as a multi-input MobileNetV2 model. The second investigates self-supervised pretraining using the additional unlabeled fundus images. The local train/test counts above describe the files provided here and should not be assumed to reproduce every study's experimental split.
-
 ---
 
 ## 💻 Code & Resources
 
-See [Dataset Structure](#dataset-structure) for the available files and their organization.
+Sample codes, experimental results, and pre-trained models are described as available in this repository:
+
+**🔗 [ird_dataset repository](https://github.com/alikarimi120/ird_dataset)**
+
+The first study evaluates single-modality CFP and IR classifiers as well as a multi-input MobileNetV2 model. The second investigates self-supervised pretraining using the additional unlabeled fundus images. The local train/test counts describe the files provided here and should not be assumed to reproduce every study's experimental split.
 
 ## 📥 How to Access
 
