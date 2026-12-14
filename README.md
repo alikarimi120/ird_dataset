@@ -9,30 +9,113 @@ The **Retinal Imaging Dataset** contains data from **391 individuals**, each pro
 This dataset supports the development of deep learning models for a comprehensive understanding of inherited retinal diseases, as described in the study:  
 **"Automated Diagnosis of the Different Types of Inherited Retinal Diseases Using Deep Learning Technique"**.
 
+The studies use paired color fundus photography (CFP) and infrared (IR) images. The first study reports acquisition with a Visucam Pro NM camera for CFP and Heidelberg Engineering equipment for IR, using data from the Iranian National Registry for Inherited Retinal Diseases (IRDReg®). The study was approved by the Ophthalmic Research Center ethics committee (IR.SBMU.ORC.REC.1396.15), and participants provided consent.
+
+## Dataset Statistics
+
+The local copy contains 782 images in each modality, organized into training and test splits. The counts below are per modality; fundus and IR files share the same filenames.
+
+| Split | Normal | RP | Stargardt | Total |
+|-------|-------:|---:|----------:|------:|
+| Train | 284 | 250 | 86 | 620 |
+| Test | 58 | 66 | 38 | 162 |
+| Total | 342 | 316 | 124 | 782 |
+
+There are 1,564 PNG files across both modalities. `final_label.csv` contains 782 rows with image filenames and Normal, RP, Stargardt, and Cataract label columns.
+
+The self-supervised study also reports 5,844 unlabeled fundus images with eye-side information but without disease labels. Those images are not present in the local copy described here.
+
+## Dataset Structure
+
+```text
+ird_dataset/
+├── final_label.csv
+└── 3Labels/
+    ├── Fundos/
+    │   ├── train/{Normal,RP,Stargardt}/
+    │   ├── test/{Normal,RP,Stargardt}/
+    │   ├── train.cache
+    │   └── test.cache
+    └── IR/
+        ├── train/{Normal,RP,Stargardt}/
+        ├── test/{Normal,RP,Stargardt}/
+        ├── train.cache
+        └── test.cache
+```
+
+Each class directory contains PNG images. The cache files accompany the train and test splits.
+
+## Study Evaluation
+
+The first study evaluates single-modality CFP and IR classifiers as well as a multi-input MobileNetV2 model. The second investigates self-supervised pretraining using the additional unlabeled fundus images. The local train/test counts above describe the files provided here and should not be assumed to reproduce every study's experimental split.
+
 ---
 
 ## 📥 How to Access
 
-To request access to the dataset, please complete **one** of the following forms:  
+To request access to the Inherited Retinal Diseases Image Bank, please complete **one** of the following forms:
 
-1. **Web form via university portal**:  
-   [🔗 Access via RIOVS SBMU Portal](https://en.riovs.sbmu.ac.ir/Access-to-Inherited-Retinal-Diseases-Image-Bank)  
+**🔗 [Access Request Form via RIOVS SBMU Portal](https://en.riovs.sbmu.ac.ir/Access-to-Inherited-Retinal-Diseases-Image-Bank)**
 
-2. **Google Form**:  
-   [🔗 Access via Google Form](https://forms.gle/2NsrLxojnDg7kphy5)  
+**🔗 [Access Request Form via Google Forms](https://forms.gle/2NsrLxojnDg7kphy5)**
 
 ---
 
 ## 📜 Usage Policy
 
-By submitting the form, you agree to:  
+By accessing the dataset, you agree to:
 
-- Use the dataset **only** for non-commercial research purposes  
-- Properly cite the related study in any publications  
-- Not redistribute the dataset without permission  
+✅ Use the dataset **solely for academic and non-commercial research purposes**
+
+✅ Properly **cite the related publication** in any resulting research outputs
+
+✅ **Not redistribute** the dataset to third parties without explicit permission
+
+✅ Comply with all **ethical standards and regulations** regarding medical data usage
+
+✅ Protect patient privacy and **not attempt to re-identify individuals**
 
 ---
 
-## 📧 Official Contact
+## Citation
 
-**Email:** [sabbaghi.opt@gmail.com](mailto:sabbaghi.opt@gmail.com)  
+If you use this dataset in your research, please cite the following papers:
+
+```bibtex
+@article{jafarbeglou2025deep,
+  title={A deep learning model for diagnosis of inherited retinal diseases},
+  author={Jafarbeglou, Freshteh and Ahmadieh, Hamid and Soleimani, Farnaz and Karimi, Ali and Daftarian, Narsis and Fekri, Sahba and Motevasseli, Tahmineh and Naderan, Morteza and Kamali Doust Azad, Babak and Sheikhtaheri, Abbas and others},
+  journal={Scientific Reports},
+  volume={15},
+  number={1},
+  pages={22523},
+  year={2025},
+  publisher={Nature Publishing Group UK, London}
+}
+
+@article{karimi2025self,
+  title={A self-supervised learning method for detection of retinitis pigmentosa and Stargardt disease},
+  author={Karimi, Ali and Ahmadieh, Hamid and Sadeghi Tabrizi, Melika and Daftarian, Narsis and Farshian Abbasi, Ali and Fekri, Sahba and Ghattan Kashani, Hadi and Baghban Jaldian, Hemn and Yazdanpanah, Mahdi and Shariat Panahi, Masoud and others},
+  journal={Scientific Reports},
+  volume={15},
+  number={1},
+  pages={43306},
+  year={2025},
+  publisher={Nature Publishing Group UK, London}
+}
+```
+
+## Contact
+
+**Ali Karimi**
+
+School of Electrical and Computer Engineering, College of Engineering, University of Tehran, Tehran, Iran
+
+- 📧 **Email:** [aliiikarimi@ut.ac.ir](mailto:aliiikarimi@ut.ac.ir), [alikarimi120@gmail.com](mailto:alikarimi120@gmail.com)
+- 🐙 **GitHub:** [@alikarimi120](https://github.com/alikarimi120)
+- 💼 **LinkedIn:** [alikarimi120](https://www.linkedin.com/in/alikarimi120/)
+- **Dataset contact:** [sabbaghi.opt@gmail.com](mailto:sabbaghi.opt@gmail.com)
+
+## License
+
+Academic use is permitted. For commercial use, please contact us for permission.
